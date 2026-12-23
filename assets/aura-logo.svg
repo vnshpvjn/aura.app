@@ -1,0 +1,27 @@
+<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="auraBg" x1="48" y1="48" x2="464" y2="464" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1E5F4B" />
+      <stop offset="55%" stop-color="#2D7D66" />
+      <stop offset="100%" stop-color="#48AC8D" />
+    </linearGradient>
+    <linearGradient id="auraLeaf" x1="256" y1="120" x2="256" y2="372" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="100%" stop-color="#EAF5F1" />
+    </linearGradient>
+  </defs>
+  <rect x="24" y="24" width="464" height="464" rx="136" fill="url(#auraBg)" />
+  <circle cx="256" cy="256" r="148" stroke="#FFFFFF" stroke-opacity="0.34" stroke-width="16" />
+  <circle cx="256" cy="256" r="184" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="6" />
+  <path
+    d="M256 122C314 177 344 234 344 285C344 335 305 372 256 372C207 372 168 335 168 285C168 234 198 177 256 122Z"
+    fill="url(#auraLeaf)"
+  />
+  <path
+    d="M256 182V338M256 274L298 238M256 302L215 267"
+    stroke="#1E5F4B"
+    stroke-width="20"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+</svg>
